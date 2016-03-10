@@ -1,2 +1,2 @@
 ## Humble beginnings...
-![hardware overview](https://github.com/dareno/hsec/blob/master/img/hardware.JPG)
+![hardware overview](https://github.com/dareno/hsec/blob/master/img/hardware.jpg)
